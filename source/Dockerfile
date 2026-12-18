@@ -18,7 +18,7 @@ COPY . .
 RUN CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -o /main .
 
 # Start a new stage from scratch
-FROM alpine:3.24
+FROM alpine:3.25
 
 # Install certificates for HTTPS support; upgrade both packages so the base
 # image's ca-certificates-bundle doesn't keep the old (pre-eMudhra-fix) roots
